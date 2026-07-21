@@ -1,0 +1,6 @@
+{
+  "name": "AI Chatbot",
+  "description": "A premium AI Chatbot cloning the UI/UX of Gemini with built-in web search, document uploads, and local history persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
